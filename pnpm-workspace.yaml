@@ -6,6 +6,7 @@ overrides:
   source-map-js@^1: ^1.2.2
   js-yaml: '>=4.3.2 <5.0.0'
   '@vitest/mocker@^5': ^5.0.5
+  cross-spawn@^7: ^7.1.2
 nodeLinker: hoisted
 allowBuilds:
   unrs-resolver: true
