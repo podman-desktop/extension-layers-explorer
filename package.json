@@ -37,7 +37,7 @@
     "watch": "vite build -w"
   },
   "dependencies": {
-    "tar": "^8.0.4"
+    "tar": "^8.1.2"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
