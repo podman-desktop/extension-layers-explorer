@@ -50,7 +50,7 @@
     "eslint-plugin-sonarjs": "^4.2.3",
     "globals": "^17.15.0",
     "prettier": "^3.10.3",
-    "typescript": "5.9.3",
+    "typescript": "6.0.3",
     "typescript-eslint": "^8.76.0",
     "validator": "^13.15.35",
     "vite": "^8.4.4",
